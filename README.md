@@ -1,9 +1,9 @@
-# Hi there! 👋 I'm [YOUR NAME]
+# Hi there! 👋 I'm João Claudimo.
 
 <br>
 
 <p align="center">
-  <em>A Developer and Data Analyst who is passionate about finding patterns and strategic edges in the world of betting.</em>
+  <em>A developer and data analyst who is passionate about finding patterns and strategic edges in the world of betting. I also enjoy building websites and automating manual processes.</em>
 </p>
 
 ---
@@ -90,7 +90,7 @@ Here are the projects I'm currently developing. Feel free to explore and provide
 ## 📫 Where to Find Me
 
 <p align="center">
-  <a href="mailto:[joaoclaudino@proton.me]">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+  <a href="mailto:joaoclaudino@proton.me">
+    <img src="https://img.shields.io/badge/Proton_Mail-8B50A4?style=for-the-badge&logo=protonmail&logoColor=white" alt="Proton Mail"/>
   </a>
 </p>
