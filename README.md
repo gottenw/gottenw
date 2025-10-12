@@ -23,9 +23,6 @@ Currently, I'm also exploring frontend development with **Next.js** to build int
   <a href="https://www.r-project.org/" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R"/>
   </a>
-  <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-  </a>
   <a href="https://numpy.org/" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
   </a>
