@@ -1,4 +1,4 @@
-# Hi there! 👋 I'm João Claudimo.
+# Hi there! 👋 I'm João Claudino.
 
 <br>
 
