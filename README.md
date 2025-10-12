@@ -48,7 +48,7 @@ Here are the projects I'm currently developing. Feel free to explore and provide
 <a href="https://github.com/gottenw/terminal" style="text-decoration: none; color: inherit;">
   <div style="border: 1px solid #30363d; border-radius: 8px; padding: 16px; margin-bottom: 16px;">
     <h3>💻 terminal</h3>
-    <p>A creative personal portfolio that simulates a command-line terminal in the browser. Visitors use commands like <code>about</code> and <code>projects</code> to navigate. It's a unique way to showcase my profile and front-end skills.</p>
+    <p>A creative personal portfolio that simulates a command-line terminal in the browser. Visitors use commands like <code>sobremim</code> and <code>portfolio</code> to navigate. It's a unique way to showcase my profile and front-end skills.</p>
     <p>
       <strong>Technologies:</strong> 
       <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
