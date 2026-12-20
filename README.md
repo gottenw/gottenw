@@ -1,96 +1,64 @@
-# Hi there! 👋 I'm João Claudino.
+<div align="center">
 
-<br>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=130&section=header&text=JO%C3%83O%20CLAUDINO&fontSize=38&fontColor=0F5132&color=FFFFFF&stroke=198754&strokeWidth=2" width="100%" alt="João Claudino" />
 
-<p align="center">
-  <em>A developer and data analyst who is passionate about finding patterns and strategic edges in the world of betting. I also enjoy building websites and automating manual processes.</em>
-</p>
+<br/>
 
----
-
-I'm a programmer who merges the power of data analysis with the dynamics of the betting market. I leverage **Python** and **R** to develop statistical models, automate data collection, and build algorithms that help me make smarter, data-driven decisions.
-
-Currently, I'm also exploring frontend development with **Next.js** to build interactive dashboards and user interfaces that can visualize my analysis and results in a clear and effective way.
-
-<br>
-
-## 🎲 My Toolkit & Technologies
-
-<p align="center">
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  </a>
-  <a href="https://www.r-project.org/" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R"/>
-  </a>
-  <a href="https://numpy.org/" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-  </a>
-  
-  <a href="https://nextjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"/>
-  </a>
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
-  </a>
-</p>
-
----
-
-## 🚀 My Featured Projects
-
-Here are the projects I'm currently developing. Feel free to explore and provide feedback!
-
-<br>
-
-<div>
-
-<a href="https://github.com/gottenw/terminal" style="text-decoration: none; color: inherit;">
-  <div style="border: 1px solid #30363d; border-radius: 8px; padding: 16px; margin-bottom: 16px;">
-    <h3>💻 terminal</h3>
-    <p>A creative personal portfolio that simulates a command-line terminal in the browser. Visitors use commands like <code>sobremim</code> and <code>portfolio</code> to navigate. It's a unique way to showcase my profile and front-end skills.</p>
-    <p>
-      <strong>Technologies:</strong> 
-      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
-    </p>
-  </div>
+<a href="#featured-case">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3200&pause=1400&color=15803D&background=F8FAF9&center=true&vCenter=true&multiline=true&repeat=true&width=920&height=74&lines=Eve+Forecasting+%7C+667+Bets+%7C+ROI+%2B12.60%25+%7C+P%2FL+%2B81.79u+%7C+Hit+Rate+59.34%25;EMDD+22.42+%7C+t-stat+3.492+%7C+p-value+0.05%25" alt="Typing animation of the predictive model's key metrics" />
 </a>
 
-<a href="https://github.com/gottenw/spm-bets" style="text-decoration: none; color: inherit;">
-  <div style="border: 1px solid #30363d; border-radius: 8px; padding: 16px;">
-    <h3>⚽ spm-bets</h3>
-    <p>Data analysis project for sports betting. This tool is a spreadsheet system, which are then cleaned and analyzed to see our betting results.</p>
-    <p>
-      <strong>Technologies:</strong> 
-      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
-    </p>
-  </div>
-</a>
+<br/>
+
+`Data Scientist & Sports Quant Researcher` · `Maceió, Brazil` · `Eve Forecasting`
+
+<br/>
+
+[![Telegram](https://img.shields.io/badge/Telegram-@joaonaithen-15803D?style=for-the-badge&logo=telegram&logoColor=FFFFFF&labelColor=FFFFFF)](https://t.me/joaonaithen)
+[![Email](https://img.shields.io/badge/Proton-joaoclaudino%40proton.me-0F5132?style=for-the-badge&logo=protonmail&logoColor=FFFFFF&labelColor=FFFFFF)](mailto:joaoclaudino@proton.me)
 
 </div>
 
 ---
 
-## ⚡ My GitHub Stats
+## About
 
-<p align="center">
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img align="center" src="https://github-readme-stats.vercel.app/api?username=gottenw&show_icons=true&theme=tokyonight&line_height=27" alt="GitHub Stats"/>
-  </a>
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gottenw&layout=compact&theme=tokyonight" alt="Top Languages"/>
-  </a>
-</p>
+I build statistical models, run quantitative research on sports markets, and design the data infrastructure behind them. Most of my time goes to **Eve Forecasting**, where I develop and validate pricing models.
+
+If an edge doesn't pass a significance test, it doesn't go to production.
+
+**Languages:** Portuguese (native) · Spanish (fluent) · English (basic)
 
 ---
 
-## 📫 Where to Find Me
+## Featured Case
 
-<p align="center">
-  <a href="mailto:joaoclaudino@proton.me">
-    <img src="https://img.shields.io/badge/Proton_Mail-8B50A4?style=for-the-badge&logo=protonmail&logoColor=white" alt="Proton Mail"/>
-  </a>
-</p>
+Real validation sample of a predictive sports betting model. Architecture, features, and code remain private.
+
+| Total Bets | ROI | Profit/Loss | Total Staked | Hit Rate |
+| :---: | :---: | :---: | :---: | :---: |
+| **667** | **+12.60%** | **+81.79u** | **649.05u** | **59.34%** |
+
+| EMDD | T-Statistic | P-value |
+| :---: | :---: | :---: |
+| **22.42** | **3.492** | **0.05%** |
+
+<sub>EMDD = Expected Maximum Drawdown.</sub>
+
+I judge a model by drawdown and statistical significance, not by screenshots. Models, datasets, and strategies live in private repositories.
+
+---
+
+## Stack
+
+| Modeling | Data & Infrastructure |
+| :--- | :--- |
+| `Python` · `R` | `DuckDB` · `Supabase` |
+| NumPy, SciPy, Polars, tidymodels | Local pipelines, analytical SQL, reproducible automation |
+| Bayesian inference, backtesting | `Fedora` · `VS Code` |
+
+---
+
+<div align="center">
+  <sub>Maceió, Brazil · Off the clock: gym, boxing, online games, and football</sub>
+</div>
