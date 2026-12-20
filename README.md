@@ -5,12 +5,12 @@
 <br/>
 
 <a href="#featured-case">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3200&pause=1400&color=15803D&background=F8FAF9&center=true&vCenter=true&multiline=true&repeat=true&width=920&height=74&lines=Eve+Forecasting+%7C+667+Bets+%7C+ROI+%2B12.60%25+%7C+P%2FL+%2B81.79u+%7C+Hit+Rate+59.34%25;EMDD+22.42+%7C+t-stat+3.492+%7C+p-value+0.05%25" alt="Typing animation of the predictive model's key metrics" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3200&pause=1400&color=15803D&background=F8FAF9&center=true&vCenter=true&multiline=true&repeat=true&width=920&height=74&lines=Eve+Forecasting+%7C+1%2C952+Bets+%7C+ROI+%2B10.63%25+%7C+P%2FL+%2B205.6u+%7C+Hit+Rate+57.93%25;t-stat+5.00+%7C+p-value+%3C0.001%25" alt="Typing animation of the predictive models' key metrics" />
 </a>
 
 <br/>
 
-`Data Scientist & Sports Quant Researcher` · `Maceió, Brazil` · `Eve Forecasting`
+`Data Scientist & Sports Quant Researcher` · `Maceió, Brazil` · `Eve Forecasting` · `Volix`
 
 <br/>
 
@@ -23,7 +23,7 @@
 
 ## About
 
-I build statistical models, run quantitative research on sports markets, and design the data infrastructure behind them. Most of my time goes to **Eve Forecasting**, where I develop and validate pricing models.
+I build statistical models, run quantitative research on sports markets, and design the data infrastructure behind them. Most of my time goes to **Eve Forecasting**, where I develop and validate pricing models. I also work as a Data Scientist at **Volix**, a Brazilian pricetech company.
 
 If an edge doesn't pass a significance test, it doesn't go to production.
 
@@ -33,19 +33,19 @@ If an edge doesn't pass a significance test, it doesn't go to production.
 
 ## Featured Case
 
-Real validation sample of a predictive sports betting model. Architecture, features, and code remain private.
+Out-of-sample results from predictive models for sports betting. Architecture, features, and code remain private.
 
 | Total Bets | ROI | Profit/Loss | Total Staked | Hit Rate |
 | :---: | :---: | :---: | :---: | :---: |
-| **667** | **+12.60%** | **+81.79u** | **649.05u** | **59.34%** |
+| **1,952** | **+10.63%** | **+205.6u** | **1,934.05u** | **57.93%** |
 
-| EMDD | T-Statistic | P-value |
-| :---: | :---: | :---: |
-| **22.42** | **3.492** | **0.05%** |
+| T-Statistic | P-value |
+| :---: | :---: |
+| **≈ 5.00** | **< 0.001%** |
 
-<sub>EMDD = Expected Maximum Drawdown.</sub>
+<sub>P-value is two-sided.</sub>
 
-I judge a model by drawdown and statistical significance, not by screenshots. Models, datasets, and strategies live in private repositories.
+I judge a model by statistical significance, not by screenshots. Models, datasets, and strategies live in private repositories.
 
 ---
 
