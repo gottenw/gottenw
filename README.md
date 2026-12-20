@@ -19,21 +19,17 @@
 
 </div>
 
----
-
 ## About
 
-I build statistical models, run quantitative research on sports markets, and design the data infrastructure behind them. Most of my time goes to **Eve Forecasting**, where I develop and validate pricing models. I also work as a Data Scientist at **Volix**, a Brazilian pricetech company.
+I build statistical models, run quantitative research on sports markets, and design the data infrastructure behind them. Most of my time goes to Eve Forecasting, where I develop and validate pricing models. I also work as a Data Scientist at Volix, a Brazilian pricetech company.
 
 If an edge doesn't pass a significance test, it doesn't go to production.
 
-**Languages:** Portuguese (native) · Spanish (fluent) · English (basic)
-
----
+Languages: Portuguese (native), Spanish (fluent), English (basic).
 
 ## Featured Case
 
-Out-of-sample results from predictive models for sports betting. Architecture, features, and code remain private.
+Out-of-sample results from predictive models for sports betting. The models, datasets, and strategies are in private repositories.
 
 | Total Bets | ROI | Profit/Loss | Total Staked | Hit Rate |
 | :---: | :---: | :---: | :---: | :---: |
@@ -45,10 +41,6 @@ Out-of-sample results from predictive models for sports betting. Architecture, f
 
 <sub>P-value is two-sided.</sub>
 
-I judge a model by statistical significance, not by screenshots. Models, datasets, and strategies live in private repositories.
-
----
-
 ## Stack
 
 | Modeling | Data & Infrastructure |
@@ -56,8 +48,6 @@ I judge a model by statistical significance, not by screenshots. Models, dataset
 | `Python` · `R` | `DuckDB` · `Supabase` |
 | NumPy, SciPy, Polars, tidymodels | Local pipelines, analytical SQL, reproducible automation |
 | Bayesian inference, backtesting | `Fedora` · `VS Code` |
-
----
 
 <div align="center">
   <sub>Maceió, Brazil · Off the clock: gym, boxing, online games, and football</sub>
